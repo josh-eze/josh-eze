@@ -2,7 +2,7 @@
 
 **Physics major · Mathematics minor · Bates College ’27**
 
-I'm an aspiring electrical engineer interested in embedded systems, hardware testing, and power systems. I enjoy building physical systems, finding out why they fail, and learning how to make them work reliably.
+I'm interested in electrical engineering, particularly power and control systems. I enjoy applying physics to practical problems, building things, and understanding how they work.
 
 ---
 
@@ -27,9 +27,6 @@ I extended a wired LilyBot platform into a battery-powered robot controlled over
 | Lab and testing | Digital multimeters, DC power supplies, hardware troubleshooting |
 | Tools | Git, GitHub |
 
-## Currently developing
-
-I'm building on my physics background to strengthen my skills in electrical engineering, PCB bring-up, system validation, and power systems. I'm interested in learning from experienced engineers and contributing to practical engineering problems.
 
 ---
 
