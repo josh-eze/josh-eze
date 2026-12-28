@@ -25,7 +25,7 @@ I extended a wired LilyBot platform into a battery-powered robot controlled over
 | Embedded systems | Raspberry Pi Pico W, motor drivers, GPIO, PWM |
 | Communication | Wi-Fi, TCP sockets |
 | Lab and testing | Digital multimeters, DC power supplies, hardware troubleshooting |
-| Tools | Git, GitHub, AI-assisted programming |
+| Tools | Git, GitHub |
 
 ## Currently developing
 
